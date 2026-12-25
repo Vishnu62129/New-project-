@@ -1,2 +1,2 @@
-# New-project-
+# projects
 New project description 
